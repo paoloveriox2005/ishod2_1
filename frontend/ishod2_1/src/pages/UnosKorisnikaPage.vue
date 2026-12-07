@@ -19,7 +19,7 @@
         :rules="[val => (val && val.length > 0) || 'unesite prezime']"
       />
 
-      <q-toggle v-model="accept" label="I accept the license and terms" />
+      <q-toggle v-model="accept" label="Prihvaćam uvjete" />
 
       <div>
         <q-btn label="Spremi" type="Spremi" color="primary" />
