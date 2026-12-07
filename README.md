@@ -19,3 +19,5 @@
 # git config --local user.email "pgasparov@veleri.hr"
 # git commit -m "izmjene"
 # git push -u origin main
+# http://localhost:9000/#/unoskorisnika
+# http://localhost:9000/#/application-json
